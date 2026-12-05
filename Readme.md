@@ -1,3 +1,10 @@
 # My solutions for the Advent of Code challange
-Contains solutions from 2023
-I hihgly recommend you participate at [https://adventofcode.com](https://adventofcode.com)
+[https://adventofcode.com](https://adventofcode.com)
+
+## Years
+| Year | Language | Folder |
+|:----:|:---------|--------|
+|2026  |Prolog    |[./2026](./2026)|
+|2024  |Python    |[./2024](./2024)|
+|2023  |Python    |[./2023](./2023)|
+
